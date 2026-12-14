@@ -1,70 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <meta name="description" content="Wenrui Xu's academic homepage.">
-  <meta name="keywords" content="Wenrui Xu, machine learning, large language models, hyperdimensional computing, University of Minnesota">
-
-  <title>Wenrui Xu</title>
-
-  <link href="assets/img/UMN.png" rel="icon">
-  <link href="assets/img/UMN.png" rel="apple-touch-icon">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wenrui Xu — Research &amp; Engineering</title>
+  <meta name="description" content="Wenrui Xu, Electrical Engineering Ph.D. student at the University of Minnesota Twin Cities. Research on biomedical signals and language model security, and R&amp;D work at Boston Scientific.">
+  <link rel="icon" href="assets/img/UMN.png">
+  <link rel="apple-touch-icon" href="assets/img/UMN.png">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/homepage.css">
+  <script src="assets/js/homepage.js" defer></script>
 </head>
-
 <body>
-  <header class="masthead">
-    <div class="masthead-inner">
-      <a class="site-title" href="index.html">Wenrui Xu</a>
-      <nav class="masthead-nav" aria-label="Main navigation">
-        <a href="#about">About Me</a>
-        <a href="assets/Wenrui_Xu_Resume_ML.pdf">CV</a>
+  <a class="skip" href="#about">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="monogram" href="#about" aria-label="Wenrui Xu, home">WX</a>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#education">Education &amp; News</a>
+        <a href="#work">Selected Work</a>
+        <a href="#experience">Experience</a>
         <a href="#publications">Publications</a>
       </nav>
+      <div class="header-controls">
+        <button id="theme" class="icon-button" type="button" aria-label="Switch to dark mode" hidden>
+          <i class="bi bi-moon-stars" aria-hidden="true"></i>
+        </button>
+        <button id="menu" class="icon-button" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+      </div>
     </div>
   </header>
 
-  <div class="page">
-    <aside class="author-profile" aria-label="Author profile">
-      <img class="author-photo" src="assets/img/Wenrui.jpg" alt="Wenrui Xu">
-      <h1>Wenrui Xu</h1>
-      <p class="author-title">Electrical Engineering Ph.D. Student</p>
-      <p class="author-affiliation">University of Minnesota Twin Cities</p>
-
-      <a class="follow-button" href="assets/Wenrui_Xu_Resume_ML.pdf">CV / Resume</a>
-
-      <ul class="author-links">
-        <li>
-          <a href="https://github.com/WenruiXu">
-            <i class="bi bi-github"></i>
-            GitHub
-          </a>
-        </li>
-        <li>
-          <a href="https://www.linkedin.com/in/wenrui-xu-6656451a1/">
-            <i class="bi bi-linkedin"></i>
-            LinkedIn
-          </a>
-        </li>
-        <li>
-          <a href="https://scholar.google.com/citations?user=ZfyHmiIAAAAJ&amp;hl=en">
-            <i class="bi bi-mortarboard"></i>
-            Google Scholar
-          </a>
-        </li>
-      </ul>
-    </aside>
-
-    <main id="main" class="archive">
-      <section id="about">
-        <h1 class="page-title">Hello :)</h1>
+  <main class="container">
+    <section id="about" class="intro" aria-labelledby="name">
+      <div class="identity">
+        <h1 id="name">Wenrui Xu</h1>
+        <p class="greeting">Hello :)</p>
+      </div>
+      <img class="portrait" src="assets/img/wenrui.webp" alt="Wenrui Xu" width="720" height="935" fetchpriority="high">
+      <div class="bio">
         <p>
           My name is Wenrui Xu, and I am pursuing a Ph.D. in Electrical Engineering
           at the College of Science and Engineering, University of Minnesota Twin Cities,
-          where I am advised by Prof. <a href="https://people.ece.umn.edu/~parhi/">Keshab K. Parhi</a>.
+          where I am advised by Prof. <a href="https://cse.umn.edu/ece/keshab-parhi">Keshab K. Parhi</a>.
         </p>
         <p>
           I received my Bachelor of Computer Engineering from the University of Minnesota
@@ -72,107 +53,261 @@
           large language models, representation learning, and hyperdimensional
           computing, with a focus on time-series data analysis and AI security.
         </p>
-      </section>
+      </div>
+      <div class="contact" aria-label="Contact and profiles">
+        <a class="cv" href="assets/Wenrui_Xu_Resume_ML.pdf"><i class="bi bi-file-earmark-text" aria-hidden="true"></i>CV</a>
+        <a href="mailto:xu000424@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i>Email</a>
+        <a href="https://scholar.google.com/citations?user=ZfyHmiIAAAAJ&amp;hl=en" aria-label="Google Scholar"><i class="bi bi-mortarboard" aria-hidden="true"></i><span><span class="scholar-prefix">Google </span>Scholar</span></a>
+        <a href="https://github.com/WenruiXu"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a>
+        <a href="https://www.linkedin.com/in/wenrui-xu-6656451a1/"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a>
+      </div>
+    </section>
 
-      <section id="interests">
-        <h2>Research Interest</h2>
-        <ul class="plain-list">
-          <li><strong>Large Language Models:</strong> studying attacks, risks, and practical safeguards for modern language models.</li>
-          <li><strong>Machine Learning in Biomedical Field:</strong> developing time-series data analysis models for ECG/EEG signals, arrhythmia/seizure classification, and clinical outcome prediction.</li>
-          <li><strong>Representation Learning:</strong> learning compact and useful data representations for downstream prediction and analysis tasks.</li>
-          <li><strong>Hyperdimensional Computing:</strong> developing efficient feature selection, outlier detection, and classification methods.</li>
-          <li><strong>Knowledge Graphs:</strong> exploring structured representations for domain-aware reasoning and retrieval.</li>
+    <div class="updates">
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <article>
+          <h3>Ph.D. in Electrical Engineering</h3>
+          <p>University of Minnesota Twin Cities</p>
+          <p class="venue">2023–2028 (expected)</p>
+        </article>
+        <article>
+          <h3>Bachelor of Computer Engineering</h3>
+          <p>University of Minnesota Twin Cities</p>
+          <p class="venue">2019–2023</p>
+        </article>
+      </section>
+      <section id="news" aria-labelledby="news-heading">
+        <h2 id="news-heading">News</h2>
+        <ul>
+          <li><time datetime="2026-12">Dec 2026</time><span>Updated our September <a href="https://arxiv.org/abs/2609.11997v2">DCRA preprint</a> on robust time-series learning.</span></li>
+          <li><time datetime="2026-11">Nov 2026</time><span>Released our preprint on <a href="#alphabet-sequence">analogical reasoning in language models</a>. Our <a href="#llm-security">security survey</a> appeared in IEEE Circuits and Systems Magazine.</span></li>
+          <li><time datetime="2026-08">Aug 2026</time><span>Completed an R&amp;D internship at <a href="#simulation">Boston Scientific</a> on medical device simulation.</span></li>
         </ul>
+        <details class="archive">
+          <summary><span>Show more</span><span>Show less</span></summary>
+          <ul>
+            <li><time datetime="2026-07">Jul 2026</time><span>Updated our preprint on <a href="#energy-efficient-ai">energy-efficient AI models and agents</a>.</span></li>
+            <li><time datetime="2025-08">Aug 2025</time><span>Completed an R&amp;D internship at Boston Scientific on clinical outcome prediction.</span></li>
+            <li><time datetime="2025-05">May 2025</time><span>Released the <a href="https://arxiv.org/abs/2505.12567">language model security survey preprint</a>.</span></li>
+            <li><time datetime="2025-01">Jan 2025</time><span><a href="#ifodhd">IFODHD</a> was published online in the Journal of Signal Processing Systems.</span></li>
+            <li><time datetime="2024-08">Aug 2024</time><span>Published our paper on <a href="#heartbeat">heartbeat classification</a> using hyperdimensional computing.</span></li>
+          </ul>
+        </details>
       </section>
+    </div>
 
-      <section id="news">
-        <h2>News</h2>
-        <div class="news-box" aria-label="Recent news">
-          <div class="news-item">
-            <div class="news-date">2026-11</div>
-            <p>Published <a href="https://ieeexplore.ieee.org/document/11773338/">A Survey of Attacks on Large Language Models</a> in <strong>IEEE Circuits and Systems Magazine</strong>.</p>
-          </div>
-          <div class="news-item">
-            <div class="news-date">2026-09</div>
-            <p>Released the arXiv preprint <a href="https://arxiv.org/abs/2609.11997">DCRA: Diffusion-Conditioned Representation Alignment for Robust Time-Series Learning</a>.</p>
-          </div>
-          <div class="news-item">
-            <div class="news-date">2026-08</div>
-            <p>Completed an R&amp;D internship at <strong>Boston Scientific</strong>, building engineering tools for medical-device simulation workflows, including model execution, cloud-backed job submission, and interactive ECG/result visualization.</p>
-          </div>
-          <div class="news-item">
-            <div class="news-date">2026-07</div>
-            <p>Updated the arXiv preprint <a href="https://arxiv.org/abs/2510.22052">A Vision Toward Energy-Efficient Domain-Specific Artificial Intelligence Models and Agents</a>.</p>
-          </div>
-          <div class="news-item">
-            <div class="news-date">2025-08</div>
-            <p>Completed an R&amp;D internship at <strong>Boston Scientific</strong>, working on recurrent models for clinical outcome prediction from longitudinal ECG and heart-rate data.</p>
-          </div>
-          <div class="news-item">
-            <div class="news-date">2025-05</div>
-            <p>Released the arXiv preprint <a href="https://arxiv.org/abs/2505.12567">A Survey of Attacks on Large Language Models</a>.</p>
-          </div>
-          <div class="news-item">
-            <div class="news-date">2025</div>
-            <p>Published <a href="https://link.springer.com/article/10.1007/s11265-025-01946-x">IFODHD: Improved Feature Selection Based Outlier Detection using Hyperdimensional Computing</a> in <strong>Springer Journal of Signal Processing Systems</strong>.</p>
-          </div>
-          <div class="news-item">
-            <div class="news-date">2024</div>
-            <p>Published <a href="https://link.springer.com/article/10.1007/s11265-024-01931-w">Multi-Class Classification of Abnormal Heartbeat Detection using Hyperdimensional Computing</a> in <strong>Springer Journal of Signal Processing Systems</strong>.</p>
+    <section id="work" aria-labelledby="work-heading">
+      <h2 id="work-heading">Selected Work</h2>
+      <div class="features">
+        <article class="feature">
+          <img src="assets/img/dcra.webp" alt="" width="1200" height="400">
+          <p class="category">Research <span>arXiv · 2026</span></p>
+          <h3><a href="#dcra">Robust time-series learning with DCRA</a></h3>
+          <p>We aligned representations of clean and noisy signals to improve seizure detection on two EEG datasets.</p>
+        </article>
+        <article class="feature industry">
+          <img src="assets/img/cardiac.webp" alt="" width="1200" height="400">
+          <p class="category">Industry <span>Boston Scientific · 2026</span></p>
+          <h3><a href="#simulation">Medical device simulation tools</a></h3>
+          <p>I built tools that let engineers run simulations, submit jobs to the cloud, and interactively explore ECG results.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Industry Experience</h2>
+      <div class="experience-layout">
+        <div class="employer">
+          <h3>Boston Scientific</h3>
+          <p>R&amp;D Intern</p>
+          <p>Summers 2023–2026</p>
+        </div>
+        <div class="projects">
+          <article id="simulation">
+            <time datetime="2026">2026</time>
+            <div>
+              <h4>Medical device simulation</h4>
+              <p>Connected model execution, cloud job submission, and ECG visualization in a workflow for studying simulation results.</p>
+            </div>
+          </article>
+          <article>
+            <time datetime="2025">2025</time>
+            <div>
+              <h4>Clinical outcome prediction</h4>
+              <p>Trained recurrent models on ECG and heart rate measurements collected over several years. Evaluated how well they generalized to new patient groups.</p>
+            </div>
+          </article>
+          <article>
+            <time datetime="2024">2024</time>
+            <div>
+              <h4>Literature review with language models</h4>
+              <p>Built an application that extracts methods and quantitative results from technical papers so researchers can compare findings across studies.</p>
+            </div>
+          </article>
+          <article>
+            <time datetime="2023">2023</time>
+            <div>
+              <h4>Large-scale time-series processing</h4>
+              <p>Designed a parallel pipeline that sped up preprocessing of a 2.5 TB dataset by 40× and trained convolutional models on multichannel signals.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-heading">
+      <h2 id="publications-heading">Publications</h2>
+      <article class="paper" id="dcra">
+        <time datetime="2026">2026</time>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2609.11997">DCRA: Diffusion-Conditioned Representation Alignment for Robust Time-Series Learning</a></h3>
+          <p><strong>Wenrui Xu</strong>, Anas Enanaa, Keshab K. Parhi</p>
+          <p class="venue">arXiv preprint · 2609.11997</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2609.11997">arXiv</a>
+            <a href="https://arxiv.org/pdf/2609.11997">PDF</a>
+            <details>
+              <summary>BibTeX</summary>
+              <pre>@misc{xu2026dcra,
+  title = {{DCRA}: Diffusion-Conditioned Representation Alignment for Robust Time-Series Learning},
+  author = {Xu, Wenrui and Enanaa, Anas and Parhi, Keshab K.},
+  year = {2026},
+  eprint = {2609.11997},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG}
+}</pre>
+            </details>
           </div>
         </div>
-      </section>
-
-      <section id="publications">
-        <h2>Publications</h2>
-        <article class="publication">
-          <h3><a href="https://arxiv.org/abs/2609.11997">DCRA: Diffusion-Conditioned Representation Alignment for Robust Time-Series Learning</a></h3>
-          <p><strong>Wenrui Xu</strong>, Anas Enanaa, <a href="https://people.ece.umn.edu/~parhi/">Keshab K. Parhi</a></p>
-          <p class="venue">arXiv preprint arXiv:2609.11997, 2026</p>
-        </article>
-
-        <article class="publication">
-          <h3><a href="https://arxiv.org/abs/2510.22052">A Vision Toward Energy-Efficient Domain-Specific Artificial Intelligence Models and Agents</a></h3>
-          <p>Abhijit Chatterjee, Niraj K. Jha, Jonathan D. Cohen, Thomas L. Griffiths, Hongjing Lu, Diana Marculescu, Ashiqur Rasul, <strong>Wenrui Xu</strong>, <a href="https://people.ece.umn.edu/~parhi/">Keshab K. Parhi</a></p>
-          <p class="venue">arXiv preprint arXiv:2510.22052, 2025</p>
-        </article>
-
-        <article class="publication">
-          <h3><a href="https://ieeexplore.ieee.org/document/11773338/">A Survey of Attacks on Large Language Models</a></h3>
-          <p><strong>Wenrui Xu</strong>, <a href="https://people.ece.umn.edu/~parhi/">Keshab K. Parhi</a></p>
-          <p class="venue">IEEE Circuits and Systems Magazine, vol. 26, no. 4, pp. 10&ndash;41, 2026</p>
-        </article>
-
-        <article class="publication">
+      </article>
+      <article class="paper" id="llm-security">
+        <time datetime="2026">2026</time>
+        <div>
+          <h3><a href="https://ieeexplore.ieee.org/document/11773338/">A Survey of Attacks on Large Language Models [Feature]</a></h3>
+          <p><strong>Wenrui Xu</strong>, Keshab K. Parhi</p>
+          <p class="venue">IEEE Circuits and Systems Magazine · 26(4), 10–41</p>
+          <div class="resources">
+            <a href="https://doi.org/10.1109/MCAS.2026.3708070">Publisher</a>
+            <a href="https://arxiv.org/pdf/2505.12567">Preprint PDF</a>
+            <details>
+              <summary>BibTeX</summary>
+              <pre>@article{xu2026survey,
+  title = {A Survey of Attacks on Large Language Models [Feature]},
+  author = {Xu, Wenrui and Parhi, Keshab K.},
+  journal = {IEEE Circuits and Systems Magazine},
+  volume = {26},
+  number = {4},
+  pages = {10--41},
+  year = {2026},
+  doi = {10.1109/MCAS.2026.3708070}
+}</pre>
+            </details>
+          </div>
+        </div>
+      </article>
+      <article class="paper" id="energy-efficient-ai">
+        <time datetime="2025">2025</time>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2510.22052v2">A Vision Toward Energy-Efficient Domain-Specific Artificial Intelligence Models and Agents</a></h3>
+          <p>Abhijit Chatterjee, Niraj K. Jha, Jonathan D. Cohen, Thomas L. Griffiths, Hongjing Lu, Diana Marculescu, Ashiqur Rasul, <strong>Wenrui Xu</strong>, Keshab K. Parhi</p>
+          <p class="venue">arXiv preprint · 2510.22052 · Revised July 2026</p>
+          <p class="venue">Google Scholar lists the <a href="https://arxiv.org/abs/2510.22052v1">first version</a> as <cite>Energy-Efficient Domain-Specific Artificial Intelligence Models and Agents: Pathways and Paradigms</cite>.</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2510.22052v2">arXiv</a>
+            <a href="https://arxiv.org/pdf/2510.22052v2">PDF</a>
+            <details>
+              <summary>BibTeX</summary>
+              <pre>@misc{chatterjee2025vision,
+  title = {A Vision Toward Energy-Efficient Domain-Specific Artificial Intelligence Models and Agents},
+  author = {Chatterjee, Abhijit and Jha, Niraj K. and Cohen, Jonathan D. and Griffiths, Thomas L. and Lu, Hongjing and Marculescu, Diana and Rasul, Ashiqur and Xu, Wenrui and Parhi, Keshab K.},
+  year = {2025},
+  eprint = {2510.22052},
+  note = {Version 2, revised July 2026},
+  url = {https://arxiv.org/abs/2510.22052v2},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI}
+}</pre>
+            </details>
+          </div>
+        </div>
+      </article>
+      <article class="paper" id="ifodhd">
+        <time datetime="2024">2024</time>
+        <div>
           <h3><a href="https://link.springer.com/article/10.1007/s11265-025-01946-x">IFODHD: Improved Feature Selection Based Outlier Detection using Hyperdimensional Computing</a></h3>
-          <p><strong>Wenrui Xu</strong>, <a href="https://people.ece.umn.edu/~parhi/">Keshab K. Parhi</a></p>
-          <p class="venue">Springer Journal of Signal Processing Systems, 2025</p>
-        </article>
-
-        <article class="publication">
+          <p><strong>Wenrui Xu</strong>, Evan Krainess, Ali Payani, Hugo Latapie, Keshab K. Parhi</p>
+          <p class="venue">Journal of Signal Processing Systems · 96(12), 791–807 · Published online in 2025</p>
+          <div class="resources">
+            <a href="https://doi.org/10.1007/s11265-025-01946-x">Publisher</a>
+            <details>
+              <summary>BibTeX</summary>
+              <pre>@article{xu2024ifodhd,
+  title = {{IFODHD}: Improved Feature Selection Based Outlier Detection using Hyperdimensional Computing},
+  author = {Xu, Wenrui and Krainess, Evan and Payani, Ali and Latapie, Hugo and Parhi, Keshab K.},
+  journal = {Journal of Signal Processing Systems},
+  volume = {96},
+  number = {12},
+  pages = {791--807},
+  year = {2024},
+  doi = {10.1007/s11265-025-01946-x}
+}</pre>
+            </details>
+          </div>
+        </div>
+      </article>
+      <article class="paper" id="heartbeat">
+        <time datetime="2024">2024</time>
+        <div>
           <h3><a href="https://link.springer.com/article/10.1007/s11265-024-01931-w">Multi-Class Classification of Abnormal Heartbeat Detection using Hyperdimensional Computing</a></h3>
-          <p><strong>Wenrui Xu</strong>, <a href="https://people.ece.umn.edu/~parhi/">Keshab K. Parhi</a></p>
-          <p class="venue">Springer Journal of Signal Processing Systems, 2024</p>
-        </article>
-      </section>
-
-      <section id="education">
-        <h2>Education</h2>
-        <article class="timeline-item">
-          <h3>Ph.D. in Electrical Engineering</h3>
-          <p class="venue">University of Minnesota Twin Cities | 2023 - 2028 Expected</p>
-        </article>
-        <article class="timeline-item">
-          <h3>Bachelor of Computer Engineering</h3>
-          <p class="venue">University of Minnesota Twin Cities | 2019 - 2023</p>
-        </article>
-      </section>
-
-      <footer class="page-footer">
-        <p>&copy; 2026 Wenrui Xu</p>
-      </footer>
-    </main>
-  </div>
+          <p><strong>Wenrui Xu</strong>, Keshab K. Parhi</p>
+          <p class="venue">Journal of Signal Processing Systems · 96(8), 463–477</p>
+          <div class="resources">
+            <a href="https://doi.org/10.1007/s11265-024-01931-w">Publisher</a>
+            <details>
+              <summary>BibTeX</summary>
+              <pre>@article{xu2024heartbeat,
+  title = {Multi-Class Classification of Abnormal Heartbeat Detection using Hyperdimensional Computing},
+  author = {Xu, Wenrui and Parhi, Keshab K.},
+  journal = {Journal of Signal Processing Systems},
+  volume = {96},
+  number = {8},
+  pages = {463--477},
+  year = {2024},
+  doi = {10.1007/s11265-024-01931-w}
+}</pre>
+            </details>
+          </div>
+        </div>
+      </article>
+      <article class="paper" id="alphabet-sequence">
+        <time datetime="2026">2026</time>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2611.35158">Alphabet-Sequence Analogical Reasoning Across Large Language Models</a></h3>
+          <p>Ryan Long, <strong>Wenrui Xu</strong>, Keshab K. Parhi</p>
+          <p class="venue">arXiv preprint · 2611.35158</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2611.35158">arXiv</a>
+            <a href="https://arxiv.org/pdf/2611.35158">PDF</a>
+            <details>
+              <summary>BibTeX</summary>
+              <pre>@misc{long2026alphabet,
+  title = {Alphabet-Sequence Analogical Reasoning Across Large Language Models},
+  author = {Long, Ryan and Xu, Wenrui and Parhi, Keshab K.},
+  year = {2026},
+  eprint = {2611.35158},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI}
+}</pre>
+            </details>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="container">
+    <span>© 2026 Wenrui Xu</span>
+    <a href="#about">Back to top</a>
+  </footer>
 </body>
-
 </html>
